@@ -1,15 +1,16 @@
 # household: success
 
-- commit: 60f7ef25257501da6af288992287c7650353aab9
+- commit: fc3a210d673570f9ef90d0fbe0f9a572579f5bbd
 - ref: main
-- run: https://github.com/d-plenty/plenty-clock/actions/runs/47105709421
-- time: 2026-12-03T12:35:40Z
+- run: https://github.com/d-plenty/plenty-clock/actions/runs/47107172506
+- time: 2026-12-03T12:52:03Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:62 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Constants.kt:699:65 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:407:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/ContactsHelper.kt:408:29 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
@@ -98,7 +99,7 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/family
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796300844729.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796301381679.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/build/reports/problems/problems-report.html
 
@@ -108,7 +109,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 20s
+BUILD SUCCESSFUL in 2m 3s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -119,15 +120,14 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Timer and stopwatch: opened a new screen or dialog
 - Settings > World: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
-- Settings > Accessibility: opened a new screen or dialog
-- Settings > Language and region: opened a new screen or dialog
-- Settings > Plenty Connect: opened a new screen or dialog
-- Settings > Your data: opened a new screen or dialog
-- Settings > Recycle bin: opened a new screen or dialog
-- Settings > About Recycle bin: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
-- Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
+- Settings > Light or dark, Follow phone: opened a new screen or dialog
+- Settings > About Light or dark: opened a new screen or dialog
+- Settings > Style, Plenty: opened a new screen or dialog
+- Settings > About Style: opened a new screen or dialog
+- Settings > Corners, Round: opened a new screen or dialog
+- Settings > About Corners: opened a new screen or dialog
+- Settings > Spacing, Normal: opened a new screen or dialog
+- Settings > About Spacing: opened a new screen or dialog
+- Settings > Names under the tabs, Always: opened a new screen or dialog
 0 problems
 ```
