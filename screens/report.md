@@ -1,4 +1,4 @@
-# Screen check: family.plenty.clock.debug
+# Screen check: org.plentysoftware.clock.debug
 
 ## Problems
 
@@ -114,90 +114,99 @@ Settings > About
 ![dark: first open 1](shots/025-dark-first-open-1.png)  
 dark: first open 1
 
-![dark: main screen](shots/026-dark-main-screen.png)  
+![dark: first open 2](shots/026-dark-first-open-2.png)  
+dark: first open 2
+
+![dark: first open 3](shots/027-dark-first-open-3.png)  
+dark: first open 3
+
+![dark: first open 4](shots/028-dark-first-open-4.png)  
+dark: first open 4
+
+![dark: main screen](shots/029-dark-main-screen.png)  
 dark: main screen
 
-![dark: tab New alarm](shots/027-dark-tab-new-alarm.png)  
+![dark: tab New alarm](shots/030-dark-tab-new-alarm.png)  
 dark: tab New alarm
 
-![dark: tab Alarms, tab 1 of 4](shots/028-dark-tab-alarms-tab-1-of-4.png)  
+![dark: tab Alarms, tab 1 of 4](shots/031-dark-tab-alarms-tab-1-of-4.png)  
 dark: tab Alarms, tab 1 of 4
 
-![dark: tab World, tab 2 of 4](shots/029-dark-tab-world-tab-2-of-4.png)  
+![dark: tab World, tab 2 of 4](shots/032-dark-tab-world-tab-2-of-4.png)  
 dark: tab World, tab 2 of 4
 
-![dark: tab Timer, tab 3 of 4](shots/030-dark-tab-timer-tab-3-of-4.png)  
+![dark: tab Timer, tab 3 of 4](shots/033-dark-tab-timer-tab-3-of-4.png)  
 dark: tab Timer, tab 3 of 4
 
-![dark: tab Stopwatch, tab 4 of 4](shots/031-dark-tab-stopwatch-tab-4-of-4.png)  
+![dark: tab Stopwatch, tab 4 of 4](shots/034-dark-tab-stopwatch-tab-4-of-4.png)  
 dark: tab Stopwatch, tab 4 of 4
 
-![dark: settings](shots/032-dark-settings.png)  
+![dark: settings](shots/035-dark-settings.png)  
 dark: settings
 
-![Settings > Alarms, Snooze 10 min](shots/033-settings-alarms-snooze-10-min.png)  
+![Settings > Alarms, Snooze 10 min](shots/036-settings-alarms-snooze-10-min.png)  
 Settings > Alarms, Snooze 10 min
 
 - Settings > Alarms, Snooze 10 min: opened a new screen or dialog
 
-![Settings > Timer and stopwatch](shots/034-settings-timer-and-stopwatch.png)  
+![Settings > Timer and stopwatch](shots/037-settings-timer-and-stopwatch.png)  
 Settings > Timer and stopwatch
 
 - Settings > Timer and stopwatch: opened a new screen or dialog
 
-![Settings > World](shots/035-settings-world.png)  
+![Settings > World](shots/038-settings-world.png)  
 Settings > World
 
 - Settings > World: opened a new screen or dialog
 
-![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/039-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/037-settings-accessibility.png)  
+![Settings > Accessibility](shots/040-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/038-settings-language-and-region.png)  
+![Settings > Language and region](shots/041-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/039-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/042-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/040-settings-your-data.png)  
+![Settings > Your data](shots/043-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/041-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/044-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/042-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/045-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/043-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/046-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/044-settings-advanced.png)  
+![Settings > Advanced](shots/047-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/045-settings-about.png)  
+![Settings > About](shots/048-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -206,5 +215,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/046-app-drawer.png)  
+![app drawer](shots/049-app-drawer.png)  
 app drawer
