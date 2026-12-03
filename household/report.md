@@ -19,114 +19,101 @@ light: first open 3
 ![light: first open 4](shots/004-light-first-open-4.png)  
 light: first open 4
 
-![light: first open 5](shots/005-light-first-open-5.png)  
-light: first open 5
-
-![light: first open 6](shots/006-light-first-open-6.png)  
-light: first open 6
-
-![light: first open 7](shots/007-light-first-open-7.png)  
-light: first open 7
-
-![light: first open 8](shots/008-light-first-open-8.png)  
-light: first open 8
-
-![light: joining the household](shots/009-light-joining-the-household.png)  
+![light: joining the household](shots/005-light-joining-the-household.png)  
 light: joining the household
 
-![light: joined](shots/010-light-joined.png)  
+![light: joined](shots/006-light-joined.png)  
 light: joined
 
 - joined the test household (light)
 
-![light: main screen](shots/011-light-main-screen.png)  
+![light: main screen](shots/007-light-main-screen.png)  
 light: main screen
 
-![light: tab New alarm](shots/012-light-tab-new-alarm.png)  
+![light: tab New alarm](shots/008-light-tab-new-alarm.png)  
 light: tab New alarm
 
-![light: tab Alarms, tab 1 of 4](shots/013-light-tab-alarms-tab-1-of-4.png)  
+![light: tab Alarms, tab 1 of 4](shots/009-light-tab-alarms-tab-1-of-4.png)  
 light: tab Alarms, tab 1 of 4
 
-![light: tab World, tab 2 of 4](shots/014-light-tab-world-tab-2-of-4.png)  
+![light: tab World, tab 2 of 4](shots/010-light-tab-world-tab-2-of-4.png)  
 light: tab World, tab 2 of 4
 
-![light: tab Timer, tab 3 of 4](shots/015-light-tab-timer-tab-3-of-4.png)  
+![light: tab Timer, tab 3 of 4](shots/011-light-tab-timer-tab-3-of-4.png)  
 light: tab Timer, tab 3 of 4
 
-![light: tab Stopwatch, tab 4 of 4](shots/016-light-tab-stopwatch-tab-4-of-4.png)  
+![light: tab Stopwatch, tab 4 of 4](shots/012-light-tab-stopwatch-tab-4-of-4.png)  
 light: tab Stopwatch, tab 4 of 4
 
-![light: top bar Change the time](shots/017-light-top-bar-change-the-time.png)  
-light: top bar Change the time
-
-![light: settings](shots/018-light-settings.png)  
+![light: settings](shots/013-light-settings.png)  
 light: settings
 
-![Settings > Alarms, Snooze 10 min](shots/019-settings-alarms-snooze-10-min.png)  
+![Settings > Alarms, Snooze 10 min](shots/014-settings-alarms-snooze-10-min.png)  
 Settings > Alarms, Snooze 10 min
 
 - Settings > Alarms, Snooze 10 min: opened a new screen or dialog
 
-![Settings > Timer and stopwatch](shots/020-settings-timer-and-stopwatch.png)  
+![Settings > Timer and stopwatch](shots/015-settings-timer-and-stopwatch.png)  
 Settings > Timer and stopwatch
 
 - Settings > Timer and stopwatch: opened a new screen or dialog
 
-![Settings > World](shots/021-settings-world.png)  
+![Settings > World](shots/016-settings-world.png)  
 Settings > World
 
 - Settings > World: opened a new screen or dialog
 
-![Settings > Make it yours](shots/022-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/017-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Light or dark, Follow phone](shots/023-settings-light-or-dark-follow-phone.png)  
-Settings > Light or dark, Follow phone
+![Settings > Accessibility](shots/018-settings-accessibility.png)  
+Settings > Accessibility
 
-- Settings > Light or dark, Follow phone: opened a new screen or dialog
+- Settings > Accessibility: opened a new screen or dialog
 
-![Settings > About Light or dark](shots/024-settings-about-light-or-dark.png)  
-Settings > About Light or dark
+![Settings > Language and region](shots/019-settings-language-and-region.png)  
+Settings > Language and region
 
-- Settings > About Light or dark: opened a new screen or dialog
+- Settings > Language and region: opened a new screen or dialog
 
-![Settings > Style, Plenty](shots/025-settings-style-plenty.png)  
-Settings > Style, Plenty
+![Settings > Plenty Connect](shots/020-settings-plenty-connect.png)  
+Settings > Plenty Connect
 
-- Settings > Style, Plenty: opened a new screen or dialog
+- Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > About Style](shots/026-settings-about-style.png)  
-Settings > About Style
+![Settings > Your data](shots/021-settings-your-data.png)  
+Settings > Your data
 
-- Settings > About Style: opened a new screen or dialog
+- Settings > Your data: opened a new screen or dialog
 
-![Settings > Corners, Round](shots/027-settings-corners-round.png)  
-Settings > Corners, Round
+![Settings > Recycle bin](shots/022-settings-recycle-bin.png)  
+Settings > Recycle bin
 
-- Settings > Corners, Round: opened a new screen or dialog
+- Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Corners](shots/028-settings-about-corners.png)  
-Settings > About Corners
+![Settings > About Recycle bin](shots/023-settings-about-recycle-bin.png)  
+Settings > About Recycle bin
 
-- Settings > About Corners: opened a new screen or dialog
+- Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Spacing, Normal](shots/029-settings-spacing-normal.png)  
-Settings > Spacing, Normal
+![Settings > Privacy and security](shots/024-settings-privacy-and-security.png)  
+Settings > Privacy and security
 
-- Settings > Spacing, Normal: opened a new screen or dialog
+- Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > About Spacing](shots/030-settings-about-spacing.png)  
-Settings > About Spacing
+![Settings > Advanced](shots/025-settings-advanced.png)  
+Settings > Advanced
 
-- Settings > About Spacing: opened a new screen or dialog
+- Settings > Advanced: opened a new screen or dialog
 
-![Settings > Names under the tabs, Always](shots/031-settings-names-under-the-tabs-always.png)  
-Settings > Names under the tabs, Always
+- Settings > Help: opened another app (com.android.chrome)
 
-- Settings > Names under the tabs, Always: opened a new screen or dialog
+![Settings > About](shots/026-settings-about.png)  
+Settings > About
+
+- Settings > About: opened a new screen or dialog
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -138,5 +125,5 @@ Settings > Names under the tabs, Always
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.9.3 on port 8787, data in /tmp/household-IXSHLR
+Plenty Connect 0.9.4 on port 8787, data in /tmp/household-54lo41
 ```
