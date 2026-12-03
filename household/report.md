@@ -125,5 +125,5 @@ Settings > About
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.9.3 on port 8787, data in /tmp/household-OhMVkn
+Plenty Connect 0.9.3 on port 8787, data in /tmp/household-5xfWsC
 ```
