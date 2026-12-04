@@ -2,7 +2,7 @@
 
 ## Problems
 
-- restart, still locked: no Stop button on the locked ringing screen
+None found.
 
 ## phone, large text
 
@@ -126,10 +126,12 @@
 
 ## restart, still locked
 
-- alarm set for 7:36
+- alarm set for 8:01
 - restarted, not unlocked
 - restart, still locked: after the restart (locked): `097-restart-still-locked-after-the-restart-locked.png`
 - restart, still locked: the alarm ringing: `098-restart-still-locked-the-alarm-ringing.png`
+- Stop stopped it
+- restart, still locked: after Stop: `099-restart-still-locked-after-stop.png`
 - unlocked with the PIN
 - after unlocking: the one-off alarm is off, as it rang
-- restart, still locked: Alarms after unlocking: `099-restart-still-locked-alarms-after-unlocking.png`
+- restart, still locked: Alarms after unlocking: `100-restart-still-locked-alarms-after-unlocking.png`
