@@ -1,9 +1,9 @@
 # household: success
 
-- commit: 86c42d3a26c99667afda57b8882d605df1f630a5
-- ref: check/clock-0.3
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47236637774
-- time: 2026-12-04T00:53:13Z
+- commit: dbde793313d58105fbca00cfb0584ab49f40f687
+- ref: main
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47242293660
+- time: 2026-12-04T01:58:55Z
 
 ## Errors
 ```
@@ -85,7 +85,7 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796344988618.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796348932268.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -95,7 +95,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 17s
+BUILD SUCCESSFUL in 2m 20s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -120,14 +120,14 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 - Settings > Your data: opened a new screen or dialog
 - Settings > Recycle bin: opened a new screen or dialog
 - Settings > About Recycle bin: opened a new screen or dialog
-- Settings > Privacy and security: opened a new screen or dialog
+- Settings > Privacy and security: opened another app (com.google.android.apps.nexuslauncher)
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
 - Settings > About: opened a new screen or dialog
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_RxifymAp.", "removed", null], ["Work phone", "dev_JivpoEe6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_XW9qziad.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_JivpoEe6.": 1, "dev_XW9qziad.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_RxifymAp.", "removed", null], ["Work phone", "dev_JivpoEe6.", "on", null], ["Google sdk_gphone64_x86_64", "dev_XW9qziad.", "removed", "dev_GU9DyNxPslg3"], ["Google sdk_gphone64_x86_64", "dev_GU9DyNxP.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_GU9DyNxP.": 1, "dev_JivpoEe6.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_tUGjy1yA.", "removed", null], ["Work phone", "dev_Y9AMsPL7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_cPUcODEF.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_Y9AMsPL7.": 1, "dev_cPUcODEF.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_tUGjy1yA.", "removed", null], ["Work phone", "dev_Y9AMsPL7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_cPUcODEF.", "removed", "dev_RREhSWePMeNi"], ["Google sdk_gphone64_x86_64", "dev_RREhSWeP.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_RREhSWeP.": 1, "dev_Y9AMsPL7.": 1}}}
 2 problems
 ```
