@@ -1,9 +1,9 @@
 # screens-sideways: success
 
-- commit: 5c52d4f74577a8ff1f24e9cff7352eea2c48b235
+- commit: 00b3f016b49f0efc0704b33d86f0955e437d432c
 - ref: main
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47294107750
-- time: 2026-12-04T08:18:57Z
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47339447480
+- time: 2026-12-04T14:04:14Z
 
 ## Errors
 ```
@@ -70,7 +70,7 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796371380912.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796390333290.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/build/reports/problems/problems-report.html
 
@@ -80,7 +80,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 5s
+BUILD SUCCESSFUL in 1m 52s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: sideways, 2400x1080
@@ -124,7 +124,7 @@ Screen: sideways, 2400x1080
 - Settings > About Recycle bin: opened a new screen or dialog
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
-- Settings > Help: opened another app (com.android.chrome)
+- Settings > Help: opened in the browser (already open)
 - Settings > About: opened a new screen or dialog
 
 ## The icon on the home screen
