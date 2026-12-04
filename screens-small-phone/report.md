@@ -64,55 +64,58 @@ Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-- Settings > Language and region: opened another app (com.google.android.apps.nexuslauncher)
+![Settings > Language and region](shots/016-settings-language-and-region.png)  
+Settings > Language and region
+
+- Settings > Language and region: opened a new screen or dialog
 
 - Settings > Full-screen alarms, Allowed: opened another app (com.android.settings)
 
-![Settings > About Full-screen alarms](shots/016-settings-about-full-screen-alarms.png)  
+![Settings > About Full-screen alarms](shots/017-settings-about-full-screen-alarms.png)  
 Settings > About Full-screen alarms
 
 - Settings > About Full-screen alarms: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/017-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/018-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/018-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/019-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/019-settings-your-data.png)  
+![Settings > Your data](shots/020-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/020-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/021-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/021-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/022-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/022-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/023-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/023-settings-advanced.png)  
+![Settings > Advanced](shots/024-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/024-settings-about.png)  
+![Settings > About](shots/025-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -121,113 +124,104 @@ Settings > About
 ## dark (true black)
 
 
-![dark (true black): first open 1](shots/025-dark-true-black-first-open-1.png)  
+![dark (true black): first open 1](shots/026-dark-true-black-first-open-1.png)  
 dark (true black): first open 1
 
-![dark (true black): first open 2](shots/026-dark-true-black-first-open-2.png)  
-dark (true black): first open 2
-
-![dark (true black): first open 3](shots/027-dark-true-black-first-open-3.png)  
-dark (true black): first open 3
-
-![dark (true black): first open 4](shots/028-dark-true-black-first-open-4.png)  
-dark (true black): first open 4
-
-![dark (true black): main screen](shots/029-dark-true-black-main-screen.png)  
+![dark (true black): main screen](shots/027-dark-true-black-main-screen.png)  
 dark (true black): main screen
 
-![dark (true black): tab Alarms, tab 1 of 4](shots/030-dark-true-black-tab-alarms-tab-1-of-4.png)  
+![dark (true black): tab Alarms, tab 1 of 4](shots/028-dark-true-black-tab-alarms-tab-1-of-4.png)  
 dark (true black): tab Alarms, tab 1 of 4
 
-![dark (true black): tab World, tab 2 of 4](shots/031-dark-true-black-tab-world-tab-2-of-4.png)  
+![dark (true black): tab World, tab 2 of 4](shots/029-dark-true-black-tab-world-tab-2-of-4.png)  
 dark (true black): tab World, tab 2 of 4
 
-![dark (true black): tab Timer, tab 3 of 4](shots/032-dark-true-black-tab-timer-tab-3-of-4.png)  
+![dark (true black): tab Timer, tab 3 of 4](shots/030-dark-true-black-tab-timer-tab-3-of-4.png)  
 dark (true black): tab Timer, tab 3 of 4
 
-![dark (true black): tab Stopwatch, tab 4 of 4](shots/033-dark-true-black-tab-stopwatch-tab-4-of-4.png)  
+![dark (true black): tab Stopwatch, tab 4 of 4](shots/031-dark-true-black-tab-stopwatch-tab-4-of-4.png)  
 dark (true black): tab Stopwatch, tab 4 of 4
 
-![dark (true black): settings](shots/034-dark-true-black-settings.png)  
+![dark (true black): settings](shots/032-dark-true-black-settings.png)  
 dark (true black): settings
 
-![Settings > Alarms, Snooze 10 min](shots/035-settings-alarms-snooze-10-min.png)  
+![Settings > Alarms, Snooze 10 min](shots/033-settings-alarms-snooze-10-min.png)  
 Settings > Alarms, Snooze 10 min
 
 - Settings > Alarms, Snooze 10 min: opened a new screen or dialog
 
-![Settings > Timer and stopwatch](shots/036-settings-timer-and-stopwatch.png)  
+![Settings > Timer and stopwatch](shots/034-settings-timer-and-stopwatch.png)  
 Settings > Timer and stopwatch
 
 - Settings > Timer and stopwatch: opened a new screen or dialog
 
-![Settings > World](shots/037-settings-world.png)  
+![Settings > World](shots/035-settings-world.png)  
 Settings > World
 
 - Settings > World: opened a new screen or dialog
 
-![Settings > Make it yours](shots/038-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/036-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/039-settings-accessibility.png)  
+![Settings > Accessibility](shots/037-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/040-settings-language-and-region.png)  
+![Settings > Language and region](shots/038-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
 - Settings > Full-screen alarms, Allowed: opened another app (com.android.settings)
 
-![Settings > About Full-screen alarms](shots/041-settings-about-full-screen-alarms.png)  
+![Settings > About Full-screen alarms](shots/039-settings-about-full-screen-alarms.png)  
 Settings > About Full-screen alarms
 
 - Settings > About Full-screen alarms: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/042-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/040-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/043-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/041-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/044-settings-your-data.png)  
+![Settings > Your data](shots/042-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/045-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/043-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/046-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/044-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/047-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/045-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/048-settings-advanced.png)  
+![Settings > Advanced](shots/046-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/049-settings-about.png)  
+![Settings > About](shots/047-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -236,5 +230,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/050-app-drawer.png)  
+![app drawer](shots/048-app-drawer.png)  
 app drawer
