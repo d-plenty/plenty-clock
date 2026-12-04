@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: 86c42d3a26c99667afda57b8882d605df1f630a5
-- ref: check/clock-0.3
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47236637774
-- time: 2026-12-04T01:06:54Z
+- commit: dbde793313d58105fbca00cfb0584ab49f40f687
+- ref: main
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47242293660
+- time: 2026-12-04T01:53:05Z
 
 ## Errors
 ```
@@ -67,8 +67,8 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 > Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
+> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -79,13 +79,13 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :app:mergeFossReleaseJavaResource
 > Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:minifyFossReleaseWithR8
-> Task :app:compileFossReleaseArtProfile
 > Task :app:convertShrunkResourcesToBinaryFossRelease
+> Task :app:compileFossReleaseArtProfile
 > Task :app:optimizeFossReleaseResources
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796345315509.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796348585779.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -95,7 +95,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 55s
+BUILD SUCCESSFUL in 2m 48s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -127,7 +127,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_sVT3dzKs.", "removed", null], ["Work phone", "dev_PIMPrngd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_v9X6fc1A.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_PIMPrngd.": 1, "dev_v9X6fc1A.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_sVT3dzKs.", "removed", null], ["Work phone", "dev_PIMPrngd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_v9X6fc1A.", "removed", "dev_7KE2t7hNP_3N"], ["Google sdk_gphone64_x86_64", "dev_7KE2t7hN.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7KE2t7hN.": 1, "dev_PIMPrngd.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_iBjQjisA.", "removed", null], ["Work phone", "dev_S16FsVP2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_5oKcR4ha.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_5oKcR4ha.": 1, "dev_S16FsVP2.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_iBjQjisA.", "removed", null], ["Work phone", "dev_S16FsVP2.", "on", null], ["Google sdk_gphone64_x86_64", "dev_5oKcR4ha.", "removed", "dev_l6pAWKAEU9yl"], ["Google sdk_gphone64_x86_64", "dev_l6pAWKAE.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_S16FsVP2.": 1, "dev_l6pAWKAE.": 1}}}
 2 problems
 ```
