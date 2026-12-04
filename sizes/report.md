@@ -126,7 +126,7 @@ None found.
 
 ## restart, still locked
 
-- alarm set for 8:01
+- alarm set for 8:25
 - restarted, not unlocked
 - restart, still locked: after the restart (locked): `097-restart-still-locked-after-the-restart-locked.png`
 - restart, still locked: the alarm ringing: `098-restart-still-locked-the-alarm-ringing.png`
