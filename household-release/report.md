@@ -137,36 +137,41 @@ Settings > Advanced
 
 - Settings > Help: opened another app (com.android.chrome)
 
+![Settings > About](shots/029-settings-about.png)  
+Settings > About
+
+- Settings > About: opened a new screen or dialog
+
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_m5hTkfHo.", "removed", null], ["Work phone", "dev_9h7EZ2sC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_6kKoq8CB.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_6kKoq8CB.": 1, "dev_9h7EZ2sC.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_3LSssJ29.", "removed", null], ["Work phone", "dev_QnveIV84.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AVzXcSFT.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_AVzXcSFT.": 1, "dev_QnveIV84.": 1}}}
 
-![reinstalled: first open 1](shots/029-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/030-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/030-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/031-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/031-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/032-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/032-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/033-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_m5hTkfHo.", "removed", null], ["Work phone", "dev_9h7EZ2sC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_6kKoq8CB.", "removed", "dev_xyPDrVLKAlel"], ["Google sdk_gphone64_x86_64", "dev_xyPDrVLK.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_9h7EZ2sC.": 1, "dev_xyPDrVLK.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_3LSssJ29.", "removed", null], ["Work phone", "dev_QnveIV84.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AVzXcSFT.", "removed", "dev_msr6PP13zbAQ"], ["Google sdk_gphone64_x86_64", "dev_msr6PP13.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_QnveIV84.": 1, "dev_msr6PP13.": 1}}}
 
-![reinstalled: main screen](shots/033-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/034-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/034-plenty-connect-page.png)  
+![Plenty Connect page](shots/035-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/035-left-plenty-connect.png)  
+![left Plenty Connect](shots/036-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_m5hTkfHo.", "removed", null], ["Work phone", "dev_9h7EZ2sC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_6kKoq8CB.", "removed", "dev_xyPDrVLKAlel"], ["Google sdk_gphone64_x86_64", "dev_xyPDrVLK.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_9h7EZ2sC.": 1, "dev_xyPDrVLK.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_3LSssJ29.", "removed", null], ["Work phone", "dev_QnveIV84.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AVzXcSFT.", "removed", "dev_msr6PP13zbAQ"], ["Google sdk_gphone64_x86_64", "dev_msr6PP13.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_QnveIV84.": 1, "dev_msr6PP13.": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -183,5 +188,5 @@ left Plenty Connect
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.12.0 on port 8787, data in /tmp/household-ePCCu9
+Plenty Connect 0.12.0 on port 8787, data in /tmp/household-tEGAaq
 ```
