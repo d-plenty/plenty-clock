@@ -2,35 +2,7 @@
 
 ## Problems
 
-- restart, still locked: no locked ringing screen came up (the alarm didn't ring before unlock)
-- CRASH (restart, still locked, locked)
-```
---------- beginning of crash
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: FATAL EXCEPTION: main
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: Process: org.plentysoftware.clock.debug, PID: 1516
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{org.plentysoftware.clock.debug/org.plentysoftware.clock.LockedRingActivity}: java.lang.IllegalStateException: SharedPreferences in credential encrypted storage are not available until after user (id 0) is unlocked
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3782)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3922)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:139)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:96)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2443)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8177)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: Caused by: java.lang.IllegalStateException: SharedPreferences in credential encrypted storage are not available until after user (id 0) is unlocked
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:604)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:587)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:221)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at org.plentysoftware.theme.PlentyTheme.prefs(PlentyTheme.kt:98)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at org.plentysoftware.theme.PlentyTheme.style(PlentyTheme.kt:136)
-12-04 06:46:01.203  1516  1516 E AndroidRuntime: 	at org.plentysoftware.theme.PlentyTheme.isSimple(PlentyTheme
-```
-- restart, still locked: couldn't read the alarm after unlocking
+- restart, still locked: no Stop button on the locked ringing screen
 
 ## phone, large text
 
@@ -154,8 +126,10 @@
 
 ## restart, still locked
 
-- alarm set for 6:46
+- alarm set for 7:36
 - restarted, not unlocked
 - restart, still locked: after the restart (locked): `097-restart-still-locked-after-the-restart-locked.png`
 - restart, still locked: the alarm ringing: `098-restart-still-locked-the-alarm-ringing.png`
+- unlocked with the PIN
+- after unlocking: the one-off alarm is off, as it rang
 - restart, still locked: Alarms after unlocking: `099-restart-still-locked-alarms-after-unlocking.png`
