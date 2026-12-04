@@ -52,86 +52,89 @@ light: tab Timer, tab 3 of 4
 ![light: tab Stopwatch, tab 4 of 4](shots/012-light-tab-stopwatch-tab-4-of-4.png)  
 light: tab Stopwatch, tab 4 of 4
 
-![light: settings](shots/013-light-settings.png)  
+![light: top bar Change the time](shots/013-light-top-bar-change-the-time.png)  
+light: top bar Change the time
+
+![light: settings](shots/014-light-settings.png)  
 light: settings
 
-![Settings > Alarms, Snooze 10 min](shots/014-settings-alarms-snooze-10-min.png)  
+![Settings > Alarms, Snooze 10 min](shots/015-settings-alarms-snooze-10-min.png)  
 Settings > Alarms, Snooze 10 min
 
 - Settings > Alarms, Snooze 10 min: opened a new screen or dialog
 
-![Settings > Timer and stopwatch](shots/015-settings-timer-and-stopwatch.png)  
+![Settings > Timer and stopwatch](shots/016-settings-timer-and-stopwatch.png)  
 Settings > Timer and stopwatch
 
 - Settings > Timer and stopwatch: opened a new screen or dialog
 
-![Settings > World](shots/016-settings-world.png)  
+![Settings > World](shots/017-settings-world.png)  
 Settings > World
 
 - Settings > World: opened a new screen or dialog
 
-![Settings > Make it yours](shots/017-settings-make-it-yours.png)  
+![Settings > Make it yours](shots/018-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/018-settings-accessibility.png)  
+![Settings > Accessibility](shots/019-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/019-settings-language-and-region.png)  
+![Settings > Language and region](shots/020-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
 - Settings > Full-screen alarms, Allowed: opened another app (com.android.settings)
 
-![Settings > About Full-screen alarms](shots/020-settings-about-full-screen-alarms.png)  
+![Settings > About Full-screen alarms](shots/021-settings-about-full-screen-alarms.png)  
 Settings > About Full-screen alarms
 
 - Settings > About Full-screen alarms: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/021-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/022-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/022-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/023-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/023-settings-your-data.png)  
+![Settings > Your data](shots/024-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/024-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/025-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/025-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/026-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/026-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/027-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/027-settings-advanced.png)  
+![Settings > Advanced](shots/028-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/028-settings-about.png)  
+![Settings > About](shots/029-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -140,23 +143,23 @@ Settings > About
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_QGtXXMNJ.", "removed", null], ["Work phone", "dev_JYBM3Qg7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_5rViSbUT.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_5rViSbUT.": 1, "dev_JYBM3Qg7.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_sVT3dzKs.", "removed", null], ["Work phone", "dev_PIMPrngd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_v9X6fc1A.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_PIMPrngd.": 1, "dev_v9X6fc1A.": 1}}}
 
-![reinstalled: first open 1](shots/029-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/030-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/030-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/031-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/031-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/032-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/032-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/033-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_QGtXXMNJ.", "removed", null], ["Work phone", "dev_JYBM3Qg7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_5rViSbUT.", "removed", "dev_wwYpBpfl_8vv"], ["Google sdk_gphone64_x86_64", "dev_wwYpBpfl.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_JYBM3Qg7.": 1, "dev_wwYpBpfl.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_sVT3dzKs.", "removed", null], ["Work phone", "dev_PIMPrngd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_v9X6fc1A.", "removed", "dev_7KE2t7hNP_3N"], ["Google sdk_gphone64_x86_64", "dev_7KE2t7hN.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7KE2t7hN.": 1, "dev_PIMPrngd.": 1}}}
 
-![reinstalled: main screen](shots/033-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/034-reinstalled-main-screen.png)  
 reinstalled: main screen
 # The test household
 
@@ -171,5 +174,5 @@ reinstalled: main screen
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.11.0 on port 8787, data in /tmp/household-oy9cGF
+Plenty Connect 0.11.1 on port 8787, data in /tmp/household-lTMNnY
 ```

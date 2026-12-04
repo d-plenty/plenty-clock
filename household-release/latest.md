@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: cf540a0ea12946007b57740341c320da7029583b
+- commit: 86c42d3a26c99667afda57b8882d605df1f630a5
 - ref: check/clock-0.3
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47231179429
-- time: 2026-12-04T00:09:31Z
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47236637774
+- time: 2026-12-04T01:06:54Z
 
 ## Errors
 ```
@@ -67,8 +67,8 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -85,7 +85,7 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796342356864.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796345315509.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -95,7 +95,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 56s
+BUILD SUCCESSFUL in 2m 55s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 
@@ -127,7 +127,7 @@ Consider enabling configuration cache to speed up this build: https://docs.gradl
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_QGtXXMNJ.", "removed", null], ["Work phone", "dev_JYBM3Qg7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_5rViSbUT.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_5rViSbUT.": 1, "dev_JYBM3Qg7.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_QGtXXMNJ.", "removed", null], ["Work phone", "dev_JYBM3Qg7.", "on", null], ["Google sdk_gphone64_x86_64", "dev_5rViSbUT.", "removed", "dev_wwYpBpfl_8vv"], ["Google sdk_gphone64_x86_64", "dev_wwYpBpfl.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_JYBM3Qg7.": 1, "dev_wwYpBpfl.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_sVT3dzKs.", "removed", null], ["Work phone", "dev_PIMPrngd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_v9X6fc1A.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_PIMPrngd.": 1, "dev_v9X6fc1A.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_sVT3dzKs.", "removed", null], ["Work phone", "dev_PIMPrngd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_v9X6fc1A.", "removed", "dev_7KE2t7hNP_3N"], ["Google sdk_gphone64_x86_64", "dev_7KE2t7hN.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7KE2t7hN.": 1, "dev_PIMPrngd.": 1}}}
 2 problems
 ```
