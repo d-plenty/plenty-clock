@@ -1,133 +1,133 @@
 # sizes: success
 
-- commit: cf540a0ea12946007b57740341c320da7029583b
+- commit: 86c42d3a26c99667afda57b8882d605df1f630a5
 - ref: check/clock-0.3
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47230463634
-- time: 2026-12-03T23:53:44Z
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47231538089
+- time: 2026-12-04T00:36:03Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/Converters.kt:41:34 Condition is always 'false'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:21:97 Unchecked cast of 'MutableList<Contact?>' to 'ArrayList<Contact>'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:78:46 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/LocalContactsHelper.kt:150:67 Unchecked cast of 'MutableList<Long?>' to 'ArrayList<Long>'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:25:26 'constructor(p0: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:38:71 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/MyContextWrapper.kt:44:16 'field locale: Locale!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:333:38 'fun getDrawable(p0: Int): Drawable!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/SimpleContactsHelper.kt:385:22 'fun into(p0: Int, p1: Int): FutureTarget<Bitmap!>!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:141:28 'static field PROTOCOL_AIM: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:28 'static field PROTOCOL_MSN: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:28 'static field PROTOCOL_ICQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:28 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:28 'static field PROTOCOL_GOOGLE_TALK: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:28 'static field PROTOCOL_QQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:28 'static field PROTOCOL_JABBER: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:171:66 'static fun getBitmap(p0: ContentResolver!, p1: Uri!): Bitmap!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:40 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:64 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:68:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:222:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:235:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/FamilyContacts.kt:301:24 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:54:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:402:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:328:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:335:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:357:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:417:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+## phone, large text
 
-> Task :plenty-apps:commons:compileDebugJavaWithJavac
-> Task :plenty-apps:commons:compressDebugJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
-> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
+- phone, large text: alarms: `001-phone-large-text-alarms.png`
+- phone, large text: world: `002-phone-large-text-world.png`
+- phone, large text: timer: `003-phone-large-text-timer.png`
+- phone, large text: stopwatch: `004-phone-large-text-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- phone, large text: settings: `005-phone-large-text-settings.png`
+- phone, large text: settings (scrolled 1): `006-phone-large-text-settings-scrolled-1.png`
+- phone, large text: settings (scrolled 2): `007-phone-large-text-settings-scrolled-2.png`
+- phone, large text: settings (scrolled 3): `008-phone-large-text-settings-scrolled-3.png`
+- phone, large text: ringing (alarm): `009-phone-large-text-ringing-alarm.png`
+- phone, large text: ringing (timer): `010-phone-large-text-ringing-timer.png`
 
-> Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:305:9 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:309:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:310:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:310:33 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:311:30 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:312:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:313:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:321:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:322:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:323:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:323:24 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/MainActivity.kt:392:13 Expression is unused.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/Ringing.kt:327:70 The corresponding parameter in the supertype 'BaseSimpleActivity' is named 'resultData'. This may cause problems when calling this function with named arguments.
+## phone, largest text, dark
 
-> Task :app:compileFossDebugJavaWithJavac
-> Task :app:compressFossDebugJavaRes
-> Task :app:mergeFossDebugJavaResource
-> Task :app:dexBuilderFossDebug
-> Task :app:mergeProjectDexFossDebug
-> Task :app:mergeLibDexFossDebug
-> Task :app:packageFossDebug
-> Task :app:createFossDebugApkListingFileRedirect
-> Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796341793450.json
+- phone, largest text, dark: alarms: `011-phone-largest-text-dark-alarms.png`
+- phone, largest text, dark: world: `012-phone-largest-text-dark-world.png`
+- phone, largest text, dark: timer: `013-phone-largest-text-dark-timer.png`
+- phone, largest text, dark: stopwatch: `014-phone-largest-text-dark-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- phone, largest text, dark: settings: `015-phone-largest-text-dark-settings.png`
+- phone, largest text, dark: settings (scrolled 1): `016-phone-largest-text-dark-settings-scrolled-1.png`
+- phone, largest text, dark: settings (scrolled 2): `017-phone-largest-text-dark-settings-scrolled-2.png`
+- phone, largest text, dark: settings (scrolled 3): `018-phone-largest-text-dark-settings-scrolled-3.png`
+- phone, largest text, dark: ringing (alarm): `019-phone-largest-text-dark-ringing-alarm.png`
+- phone, largest text, dark: ringing (timer): `020-phone-largest-text-dark-ringing-timer.png`
 
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/build/reports/problems/problems-report.html
+## phone sideways
 
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+- phone sideways: alarms: `021-phone-sideways-alarms.png`
+- phone sideways: world: `022-phone-sideways-world.png`
+- phone sideways: timer: `023-phone-sideways-timer.png`
+- phone sideways: stopwatch: `024-phone-sideways-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- phone sideways: settings: `025-phone-sideways-settings.png`
+- phone sideways: settings (scrolled 1): `026-phone-sideways-settings-scrolled-1.png`
+- phone sideways: settings (scrolled 2): `027-phone-sideways-settings-scrolled-2.png`
+- phone sideways: settings (scrolled 3): `028-phone-sideways-settings-scrolled-3.png`
+- phone sideways: ringing (alarm): `029-phone-sideways-ringing-alarm.png`
+- phone sideways: ringing (timer): `030-phone-sideways-ringing-timer.png`
 
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+## small phone
 
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+- small phone: alarms: `031-small-phone-alarms.png`
+- small phone: world: `032-small-phone-world.png`
+- small phone: timer: `033-small-phone-timer.png`
+- small phone: stopwatch: `034-small-phone-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- small phone: settings: `035-small-phone-settings.png`
+- small phone: settings (scrolled 1): `036-small-phone-settings-scrolled-1.png`
+- small phone: settings (scrolled 2): `037-small-phone-settings-scrolled-2.png`
+- small phone: settings (scrolled 3): `038-small-phone-settings-scrolled-3.png`
+- small phone: ringing (alarm): `039-small-phone-ringing-alarm.png`
+- small phone: ringing (timer): `040-small-phone-ringing-timer.png`
 
-BUILD SUCCESSFUL in 2m 27s
-62 actionable tasks: 62 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-Traceback (most recent call last):
-  File "/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py", line 45, in <module>
-    PKG = package_of(APK)
-  File "/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py", line 40, in package_of
-    out = sh("aapt2", "dump", "badging", apk) or sh("aapt", "dump", "badging", apk)
-          ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py", line 26, in sh
-    return subprocess.run(args, capture_output=True, text=True, timeout=timeout).stdout
-           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/subprocess.py", line 555, in run
-    with Popen(*popenargs, **kwargs) as process:
-         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/subprocess.py", line 1039, in __init__
-    self._execute_child(args, executable, preexec_fn, close_fds,
-    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                        pass_fds, cwd, env,
-                        ^^^^^^^^^^^^^^^^^^^
-    ...<5 lines>...
-                        gid, gids, uid, umask,
-                        ^^^^^^^^^^^^^^^^^^^^^^
-                        start_new_session, process_group)
-                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/subprocess.py", line 1990, in _execute_child
-    raise child_exception_type(errno_num, err_msg, err_filename)
-FileNotFoundError: [Errno 2] No such file or directory: 'aapt2'
+## small phone, large text, sideways
+
+- small phone, large text, sideways: alarms: `041-small-phone-large-text-sideways-alarms.png`
+- small phone, large text, sideways: world: `042-small-phone-large-text-sideways-world.png`
+- small phone, large text, sideways: timer: `043-small-phone-large-text-sideways-timer.png`
+- small phone, large text, sideways: stopwatch: `044-small-phone-large-text-sideways-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- small phone, large text, sideways: settings: `045-small-phone-large-text-sideways-settings.png`
+- small phone, large text, sideways: settings (scrolled 1): `046-small-phone-large-text-sideways-settings-scrolled-1.png`
+- small phone, large text, sideways: settings (scrolled 2): `047-small-phone-large-text-sideways-settings-scrolled-2.png`
+- small phone, large text, sideways: settings (scrolled 3): `048-small-phone-large-text-sideways-settings-scrolled-3.png`
+- small phone, large text, sideways: ringing (alarm): `049-small-phone-large-text-sideways-ringing-alarm.png`
+- small phone, large text, sideways: ringing (timer): `050-small-phone-large-text-sideways-ringing-timer.png`
+
+## tablet
+
+- tablet: alarms: `051-tablet-alarms.png`
+- tablet: world: `052-tablet-world.png`
+- tablet: timer: `053-tablet-timer.png`
+- tablet: stopwatch: `054-tablet-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- tablet: settings: `055-tablet-settings.png`
+- tablet: settings (scrolled 1): `056-tablet-settings-scrolled-1.png`
+- tablet: settings (scrolled 2): `057-tablet-settings-scrolled-2.png`
+- tablet: settings (scrolled 3): `058-tablet-settings-scrolled-3.png`
+- tablet: ringing (alarm): `059-tablet-ringing-alarm.png`
+- tablet: ringing (timer): `060-tablet-ringing-timer.png`
+
+## tablet sideways, dark
+
+- tablet sideways, dark: alarms: `061-tablet-sideways-dark-alarms.png`
+- tablet sideways, dark: world: `062-tablet-sideways-dark-world.png`
+- tablet sideways, dark: timer: `063-tablet-sideways-dark-timer.png`
+- tablet sideways, dark: stopwatch: `064-tablet-sideways-dark-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- tablet sideways, dark: settings: `065-tablet-sideways-dark-settings.png`
+- tablet sideways, dark: settings (scrolled 1): `066-tablet-sideways-dark-settings-scrolled-1.png`
+- tablet sideways, dark: settings (scrolled 2): `067-tablet-sideways-dark-settings-scrolled-2.png`
+- tablet sideways, dark: settings (scrolled 3): `068-tablet-sideways-dark-settings-scrolled-3.png`
+- tablet sideways, dark: ringing (alarm): `069-tablet-sideways-dark-ringing-alarm.png`
+- tablet sideways, dark: ringing (timer): `070-tablet-sideways-dark-ringing-timer.png`
+
+## phone, dark without true black
+
+- phone, dark without true black: alarms: `071-phone-dark-without-true-black-alarms.png`
+- phone, dark without true black: world: `072-phone-dark-without-true-black-world.png`
+- phone, dark without true black: timer: `073-phone-dark-without-true-black-timer.png`
+- phone, dark without true black: stopwatch: `074-phone-dark-without-true-black-stopwatch.png`
+/home/runner/work/plenty-clock/plenty-clock/tools/sizes.py:169: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  add = find("New alarm") or find("Add alarm")
+- phone, dark without true black: settings: `075-phone-dark-without-true-black-settings.png`
+- phone, dark without true black: settings (scrolled 1): `076-phone-dark-without-true-black-settings-scrolled-1.png`
+- phone, dark without true black: settings (scrolled 2): `077-phone-dark-without-true-black-settings-scrolled-2.png`
+- phone, dark without true black: settings (scrolled 3): `078-phone-dark-without-true-black-settings-scrolled-3.png`
+- phone, dark without true black: ringing (alarm): `079-phone-dark-without-true-black-ringing-alarm.png`
+- phone, dark without true black: ringing (timer): `080-phone-dark-without-true-black-ringing-timer.png`
+74 problems
 ```
