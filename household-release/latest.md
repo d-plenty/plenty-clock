@@ -1,15 +1,16 @@
 # household-release: success
 
-- commit: 925eece1e3b1dbb147ac5781c328031cc251f018
-- ref: check/clock-0.4
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47280281427
-- time: 2026-12-04T06:37:46Z
+- commit: 5c52d4f74577a8ff1f24e9cff7352eea2c48b235
+- ref: main
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47294107680
+- time: 2026-12-04T08:21:01Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:28 'static field PROTOCOL_MSN: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
@@ -56,8 +57,8 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 > Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
+> Task :plenty-apps:commons:bundleLibCompileToJarRelease
 
 > Task :app:compileFossReleaseKotlin
 w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
@@ -74,7 +75,7 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796365460593.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796371658979.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -84,7 +85,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 55s
+BUILD SUCCESSFUL in 2m 53s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-clock/plenty-clock/.household/plenty-apps/tools/screens.py:478: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -122,12 +123,11 @@ Screen: normal, 1080x2400
 - Settings > Privacy and security: opened a new screen or dialog
 - Settings > Advanced: opened a new screen or dialog
 - Settings > Help: opened another app (com.android.chrome)
-- Settings > About: opened a new screen or dialog
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_Ka7D8ah5.", "removed", null], ["Work phone", "dev_aoN8QYuO.", "on", null], ["Google sdk_gphone64_x86_64", "dev_vntvNrnJ.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_aoN8QYuO.": 1, "dev_vntvNrnJ.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_Ka7D8ah5.", "removed", null], ["Work phone", "dev_aoN8QYuO.", "on", null], ["Google sdk_gphone64_x86_64", "dev_vntvNrnJ.", "removed", "dev_5xfnQZ6qsnH3"], ["Google sdk_gphone64_x86_64", "dev_5xfnQZ6q.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_5xfnQZ6q.": 1, "dev_aoN8QYuO.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_Ka7D8ah5.", "removed", null], ["Work phone", "dev_aoN8QYuO.", "on", null], ["Google sdk_gphone64_x86_64", "dev_vntvNrnJ.", "removed", "dev_5xfnQZ6qsnH3"], ["Google sdk_gphone64_x86_64", "dev_5xfnQZ6q.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_5xfnQZ6q.": 1, "dev_aoN8QYuO.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_m5hTkfHo.", "removed", null], ["Work phone", "dev_9h7EZ2sC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_6kKoq8CB.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_6kKoq8CB.": 1, "dev_9h7EZ2sC.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_m5hTkfHo.", "removed", null], ["Work phone", "dev_9h7EZ2sC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_6kKoq8CB.", "removed", "dev_xyPDrVLKAlel"], ["Google sdk_gphone64_x86_64", "dev_xyPDrVLK.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_9h7EZ2sC.": 1, "dev_xyPDrVLK.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_m5hTkfHo.", "removed", null], ["Work phone", "dev_9h7EZ2sC.", "on", null], ["Google sdk_gphone64_x86_64", "dev_6kKoq8CB.", "removed", "dev_xyPDrVLKAlel"], ["Google sdk_gphone64_x86_64", "dev_xyPDrVLK.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_9h7EZ2sC.": 1, "dev_xyPDrVLK.": 1}}}
 0 problems
 ```
