@@ -281,7 +281,7 @@ Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
-- Settings > Help: opened in the browser (already open)
+- Settings > Help: opened another app (com.android.chrome)
 
 
 ## The icon on the home screen
