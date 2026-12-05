@@ -1,26 +1,15 @@
 # screens-dim-dark: success
 
-- commit: 65fadbb399e96f5d2d6a8d9e0ac7aad89c5e7c25
-- ref: main
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47495638071
-- time: 2026-12-05T08:19:52Z
+- commit: 96fdf14173c408374f90c3e334131a76b061825f
+- ref: check/clock-0.5
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47522101094
+- time: 2026-12-05T13:05:37Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:142:28 'static field PROTOCOL_YAHOO: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:143:28 'static field PROTOCOL_MSN: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:144:28 'static field PROTOCOL_ICQ: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:145:28 'static field PROTOCOL_SKYPE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:146:28 'static field PROTOCOL_GOOGLE_TALK: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:147:28 'static field PROTOCOL_QQ: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:25 'class Im : Any, ContactsContract.CommonDataKinds.CommonColumns, ContactsContract.DataColumnsWithJoins' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/main/kotlin/org/fossify/commons/helpers/VcfExporter.kt:148:28 'static field PROTOCOL_JABBER: Int' is deprecated. Deprecated in Java.
@@ -60,19 +49,23 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/plenty-apps/commons/src/ma
 > Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
 
 > Task :app:compileFossDebugKotlin
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:305:9 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:309:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:310:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:310:33 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:311:30 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:312:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:313:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:321:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:322:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:323:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:323:24 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/MainActivity.kt:480:13 Expression is unused.
-w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/Ringing.kt:495:70 The corresponding parameter in the supertype 'BaseSimpleActivity' is named 'resultData'. This may cause problems when calling this function with named arguments.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:445:9 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:449:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:450:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:450:33 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:451:30 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:452:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:453:17 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:461:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:462:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:463:13 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/ClockStore.kt:463:24 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'ClockStore.Held?'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/MainActivity.kt:679:13 Expression is unused.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/MainActivity.kt:689:13 Expression is unused.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/RingParts.kt:59:56 'field scaledDensity: Float' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/Ringing.kt:227:44 Unnecessary safe call on a non-null receiver of type 'Intent'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/Ringing.kt:227:97 Unnecessary safe call on a non-null receiver of type 'Intent'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/plentysoftware/clock/Ringing.kt:634:70 The corresponding parameter in the supertype 'BaseSimpleActivity' is named 'resultData'. This may cause problems when calling this function with named arguments.
 
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
@@ -83,7 +76,7 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/app/src/main/kotlin/org/pl
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796456746265.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796475295643.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/build/reports/problems/problems-report.html
 
@@ -93,7 +86,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 27s
+BUILD SUCCESSFUL in 2m 18s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-clock/plenty-clock/.screens/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -109,13 +102,20 @@ Screen: dim-dark, 1080x2400
 ## dark (not true black)
 
 - Settings > Alarms, Snooze 10 min: opened a new screen or dialog
+- Settings > Ringing: opened a new screen or dialog
+- Settings > Waking up: opened a new screen or dialog
 - Settings > Timer and stopwatch: opened a new screen or dialog
 - Settings > World: opened a new screen or dialog
+- Settings > Bedside and widgets: opened a new screen or dialog
+- Settings > Home Assistant, Off: opened a new screen or dialog
+- Settings > Permissions, All allowed: opened a new screen or dialog
 - Settings > Make it yours: opened a new screen or dialog
 - Settings > Accessibility: opened a new screen or dialog
 - Settings > Language and region: opened a new screen or dialog
-- Settings > Full-screen alarms, Allowed: opened another app (com.android.settings)
-- Settings > About Full-screen alarms: opened a new screen or dialog
+- Settings > Upcoming alarm, 2 h: opened a new screen or dialog
+- Settings > About Upcoming alarm: opened a new screen or dialog
+- Settings > Bedtime reminder, 30 min before: opened a new screen or dialog
+- Settings > About Bedtime reminder: opened a new screen or dialog
 - Settings > Notification settings: opened another app (com.android.settings)
 - Settings > About Notification settings: opened a new screen or dialog
 - Settings > Plenty Connect: opened a new screen or dialog
