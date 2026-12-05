@@ -35,8 +35,8 @@ light: main screen: From your other phone (alarm)
 
 - light: main screen: opened From your other phone (alarm)
 
-![light: main screen: From your other phone (alarm) > Change the time (changed)](shots/007-light-main-screen-from-your-other-phone-alarm-change-the-tim.png)  
-light: main screen: From your other phone (alarm) > Change the time (changed)
+![light: main screen: From your other phone (alarm) > Wake-up alarm (changed)](shots/007-light-main-screen-from-your-other-phone-alarm-wake-up-alarm-.png)  
+light: main screen: From your other phone (alarm) > Wake-up alarm (changed)
 
 ![light: tab Alarms, tab 1 of 4](shots/008-light-tab-alarms-tab-1-of-4.png)  
 light: tab Alarms, tab 1 of 4
@@ -46,8 +46,8 @@ light: tab Alarms, tab 1 of 4: From your other phone (alarm)
 
 - light: tab Alarms, tab 1 of 4: opened From your other phone (alarm)
 
-![light: tab Alarms, tab 1 of 4: From your other phone (alarm) > Change the time (changed)](shots/010-light-tab-alarms-tab-1-of-4-from-your-other-phone-alarm-chan.png)  
-light: tab Alarms, tab 1 of 4: From your other phone (alarm) > Change the time (changed)
+![light: tab Alarms, tab 1 of 4: From your other phone (alarm) > Wake-up alarm (changed)](shots/010-light-tab-alarms-tab-1-of-4-from-your-other-phone-alarm-wake.png)  
+light: tab Alarms, tab 1 of 4: From your other phone (alarm) > Wake-up alarm (changed)
 
 ![light: tab World, tab 2 of 4](shots/011-light-tab-world-tab-2-of-4.png)  
 light: tab World, tab 2 of 4
@@ -66,112 +66,145 @@ Settings > Alarms, Snooze 10 min
 
 - Settings > Alarms, Snooze 10 min: opened a new screen or dialog
 
-![Settings > Timer and stopwatch](shots/016-settings-timer-and-stopwatch.png)  
+![Settings > Ringing](shots/016-settings-ringing.png)  
+Settings > Ringing
+
+- Settings > Ringing: opened a new screen or dialog
+
+![Settings > Waking up](shots/017-settings-waking-up.png)  
+Settings > Waking up
+
+- Settings > Waking up: opened a new screen or dialog
+
+![Settings > Timer and stopwatch](shots/018-settings-timer-and-stopwatch.png)  
 Settings > Timer and stopwatch
 
 - Settings > Timer and stopwatch: opened a new screen or dialog
 
-![Settings > World](shots/017-settings-world.png)  
+![Settings > World](shots/019-settings-world.png)  
 Settings > World
 
 - Settings > World: opened a new screen or dialog
 
-![Settings > Make it yours](shots/018-settings-make-it-yours.png)  
+![Settings > Bedside and widgets](shots/020-settings-bedside-and-widgets.png)  
+Settings > Bedside and widgets
+
+- Settings > Bedside and widgets: opened a new screen or dialog
+
+![Settings > Home Assistant, Off](shots/021-settings-home-assistant-off.png)  
+Settings > Home Assistant, Off
+
+- Settings > Home Assistant, Off: opened a new screen or dialog
+
+![Settings > Permissions, All allowed](shots/022-settings-permissions-all-allowed.png)  
+Settings > Permissions, All allowed
+
+- Settings > Permissions, All allowed: opened a new screen or dialog
+
+![Settings > Make it yours](shots/023-settings-make-it-yours.png)  
 Settings > Make it yours
 
 - Settings > Make it yours: opened a new screen or dialog
 
-![Settings > Accessibility](shots/019-settings-accessibility.png)  
+![Settings > Accessibility](shots/024-settings-accessibility.png)  
 Settings > Accessibility
 
 - Settings > Accessibility: opened a new screen or dialog
 
-![Settings > Language and region](shots/020-settings-language-and-region.png)  
+![Settings > Language and region](shots/025-settings-language-and-region.png)  
 Settings > Language and region
 
 - Settings > Language and region: opened a new screen or dialog
 
-- Settings > Full-screen alarms, Allowed: opened another app (com.android.settings)
+![Settings > Upcoming alarm, 2 h](shots/026-settings-upcoming-alarm-2-h.png)  
+Settings > Upcoming alarm, 2 h
 
-![Settings > About Full-screen alarms](shots/021-settings-about-full-screen-alarms.png)  
-Settings > About Full-screen alarms
+- Settings > Upcoming alarm, 2 h: opened a new screen or dialog
 
-- Settings > About Full-screen alarms: opened a new screen or dialog
+![Settings > About Upcoming alarm](shots/027-settings-about-upcoming-alarm.png)  
+Settings > About Upcoming alarm
+
+- Settings > About Upcoming alarm: opened a new screen or dialog
+
+![Settings > Bedtime reminder, 30 min before](shots/028-settings-bedtime-reminder-30-min-before.png)  
+Settings > Bedtime reminder, 30 min before
+
+- Settings > Bedtime reminder, 30 min before: opened a new screen or dialog
+
+![Settings > About Bedtime reminder](shots/029-settings-about-bedtime-reminder.png)  
+Settings > About Bedtime reminder
+
+- Settings > About Bedtime reminder: opened a new screen or dialog
 
 - Settings > Notification settings: opened another app (com.android.settings)
 
-![Settings > About Notification settings](shots/022-settings-about-notification-settings.png)  
+![Settings > About Notification settings](shots/030-settings-about-notification-settings.png)  
 Settings > About Notification settings
 
 - Settings > About Notification settings: opened a new screen or dialog
 
-![Settings > Plenty Connect](shots/023-settings-plenty-connect.png)  
+![Settings > Plenty Connect](shots/031-settings-plenty-connect.png)  
 Settings > Plenty Connect
 
 - Settings > Plenty Connect: opened a new screen or dialog
 
-![Settings > Your data](shots/024-settings-your-data.png)  
+![Settings > Your data](shots/032-settings-your-data.png)  
 Settings > Your data
 
 - Settings > Your data: opened a new screen or dialog
 
-![Settings > Recycle bin](shots/025-settings-recycle-bin.png)  
+![Settings > Recycle bin](shots/033-settings-recycle-bin.png)  
 Settings > Recycle bin
 
 - Settings > Recycle bin: opened a new screen or dialog
 
-![Settings > About Recycle bin](shots/026-settings-about-recycle-bin.png)  
+![Settings > About Recycle bin](shots/034-settings-about-recycle-bin.png)  
 Settings > About Recycle bin
 
 - Settings > About Recycle bin: opened a new screen or dialog
 
-![Settings > Privacy and security](shots/027-settings-privacy-and-security.png)  
+![Settings > Privacy and security](shots/035-settings-privacy-and-security.png)  
 Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/028-settings-advanced.png)  
+![Settings > Advanced](shots/036-settings-advanced.png)  
 Settings > Advanced
 
 - Settings > Advanced: opened a new screen or dialog
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/029-settings-about.png)  
-Settings > About
-
-- Settings > About: opened a new screen or dialog
-
 
 ## Scenarios (checked on the server)
 
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_duBNxXM-.", "removed", null], ["Work phone", "dev_ZjBnMYvD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_qKmsAuLU.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_ZjBnMYvD.": 1, "dev_qKmsAuLU.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_oGXHFlFC.", "removed", null], ["Work phone", "dev_ZHpKe9qV.", "on", null], ["Google sdk_gphone64_x86_64", "dev_GXcSU4p8.", "on", null]], "records": {"alarms": {"(other)": 5, "dev_GXcSU4p8.": 1, "dev_ZHpKe9qV.": 1}}}
 
-![reinstalled: first open 1](shots/030-reinstalled-first-open-1.png)  
+![reinstalled: first open 1](shots/037-reinstalled-first-open-1.png)  
 reinstalled: first open 1
 
-![reinstalled: first open 2](shots/031-reinstalled-first-open-2.png)  
+![reinstalled: first open 2](shots/038-reinstalled-first-open-2.png)  
 reinstalled: first open 2
 
-![reinstalled: first open 3](shots/032-reinstalled-first-open-3.png)  
+![reinstalled: first open 3](shots/039-reinstalled-first-open-3.png)  
 reinstalled: first open 3
 
-![reinstalled: after Use Plenty Connect](shots/033-reinstalled-after-use-plenty-connect.png)  
+![reinstalled: after Use Plenty Connect](shots/040-reinstalled-after-use-plenty-connect.png)  
 reinstalled: after Use Plenty Connect
 
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_duBNxXM-.", "removed", null], ["Work phone", "dev_ZjBnMYvD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_qKmsAuLU.", "removed", "dev_d80NHYGZYaAz"], ["Google sdk_gphone64_x86_64", "dev_d80NHYGZ.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_ZjBnMYvD.": 1, "dev_d80NHYGZ.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_oGXHFlFC.", "removed", null], ["Work phone", "dev_ZHpKe9qV.", "on", null], ["Google sdk_gphone64_x86_64", "dev_GXcSU4p8.", "removed", "dev_swRKYw5ObEv4"], ["Google sdk_gphone64_x86_64", "dev_swRKYw5O.", "on", null]], "records": {"alarms": {"(other)": 5, "dev_ZHpKe9qV.": 1, "dev_swRKYw5O.": 1}}}
 
-![reinstalled: main screen](shots/034-reinstalled-main-screen.png)  
+![reinstalled: main screen](shots/041-reinstalled-main-screen.png)  
 reinstalled: main screen
 
-![Plenty Connect page](shots/035-plenty-connect-page.png)  
+![Plenty Connect page](shots/042-plenty-connect-page.png)  
 Plenty Connect page
 
-![left Plenty Connect](shots/036-left-plenty-connect.png)  
+![left Plenty Connect](shots/043-left-plenty-connect.png)  
 left Plenty Connect
 
-- left and joined again: {"devices": [["Old Pixel", "dev_duBNxXM-.", "removed", null], ["Work phone", "dev_ZjBnMYvD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_qKmsAuLU.", "removed", "dev_d80NHYGZYaAz"], ["Google sdk_gphone64_x86_64", "dev_d80NHYGZ.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_ZjBnMYvD.": 1, "dev_d80NHYGZ.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_oGXHFlFC.", "removed", null], ["Work phone", "dev_ZHpKe9qV.", "on", null], ["Google sdk_gphone64_x86_64", "dev_GXcSU4p8.", "removed", "dev_swRKYw5ObEv4"], ["Google sdk_gphone64_x86_64", "dev_swRKYw5O.", "on", null]], "records": {"alarms": {"(other)": 5, "dev_ZHpKe9qV.": 1, "dev_swRKYw5O.": 1}}}
 # The test household
 
 - Declan (admin): the app on the emulator joins as him.
@@ -182,11 +215,11 @@ left Plenty Connect
 - Declan's old phone (removed from the server): one of each thing for every app, "From your old phone (…)". They must come back.
 - Declan's work phone (still on the server): one of each, "From your other phone (…)". They stay that phone's.
 - Recordings (with their audio): one from the old phone, one from the work phone, and "Sam's voice memo" shared with Declan, view only.
-- Recipes: a meal on the plan with each recipe. Files: Declan's settings with two clouds, from the old phone.
+- Recipes: a meal on the plan with each recipe. Warranty: a warranty. Plants: a home with a plant in it. Files: Declan's settings with two clouds, from the old phone.
 - Talk: a contact, a call and a text from each phone (and the same for Contacts, Phone and Messages on their own).
 
 ## Server log
 ```
 plenty-connect: not set up yet. Open the web page and use this setup code: TEST-HOUS-EHLD
-Plenty Connect 0.16.0 on port 8787, data in /tmp/household-Es6oBx
+Plenty Connect 0.16.0 on port 8787, data in /tmp/household-iTyM7y
 ```
