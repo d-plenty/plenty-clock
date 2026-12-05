@@ -1,9 +1,9 @@
 # sizes: success
 
-- commit: d9c88c93b10f54153ae7c4441c4adb96d3c70221
+- commit: 65fadbb399e96f5d2d6a8d9e0ac7aad89c5e7c25
 - ref: main
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47450308666
-- time: 2026-12-05T00:32:54Z
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47495637851
+- time: 2026-12-05T08:08:54Z
 
 ## Errors
 ```
@@ -120,7 +120,7 @@
 
 ## restart, still locked
 
-- alarm set for 0:32
+- alarm set for 8:08
 - restarted, not unlocked
 - restart, still locked: after the restart (locked): `097-restart-still-locked-after-the-restart-locked.png`
 - restart, still locked: the alarm ringing: `098-restart-still-locked-the-alarm-ringing.png`
