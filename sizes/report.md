@@ -36,7 +36,7 @@
 - doubled saved timers: made one
 - morning read-out:
   > Good afternoon.
-  > It's 2:06 p.m. on Saturday, the 5th of December.
+  > It's 2:41 p.m. on Saturday, the 5th of December.
   > Nothing in your calendar today.
   > Your next alarm is tomorrow at 12:45 p.m., Sam's very long alarm name, to see that it wraps and nothing runs off the card.
   > Have a great day.
@@ -111,7 +111,7 @@
 - doubled saved timers: made one
 - morning read-out:
   > Good afternoon.
-  > It's 2:14 p.m. on Saturday, the 5th of December.
+  > It's 2:49 p.m. on Saturday, the 5th of December.
   > Nothing in your calendar today.
   > Your next alarm is tomorrow at 12:45 p.m., Sam's very long alarm name, to see that it wraps and nothing runs off the card.
   > Have a great day.
@@ -186,7 +186,7 @@
 - doubled saved timers: made one
 - morning read-out:
   > Good afternoon.
-  > It's 2:22 p.m. on Saturday, the 5th of December.
+  > It's 2:57 p.m. on Saturday, the 5th of December.
   > Nothing in your calendar today.
   > Your next alarm is tomorrow at 12:45 p.m., Sam's very long alarm name, to see that it wraps and nothing runs off the card.
   > Have a great day.
@@ -213,7 +213,7 @@
 
 ## restart, still locked
 
-- alarm set for 14:28
+- alarm set for 15:03
 - restarted, not unlocked
 - restart, still locked: after the restart (locked): `152-restart-still-locked-after-the-restart-locked.png`
 - restart, still locked: the alarm ringing: `153-restart-still-locked-the-alarm-ringing.png`
