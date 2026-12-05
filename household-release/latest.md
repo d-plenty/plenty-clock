@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: 00b3f016b49f0efc0704b33d86f0955e437d432c
+- commit: d9c88c93b10f54153ae7c4441c4adb96d3c70221
 - ref: main
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47339447657
-- time: 2026-12-04T13:24:48Z
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47450309033
+- time: 2026-12-05T01:05:38Z
 
 ## Errors
 ```
@@ -56,11 +56,11 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
 > Task :plenty-apps:commons:compressReleaseJavaRes
-> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
 
 > Task :app:compileFossReleaseKotlin
-w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:33:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
+w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/app/src/main/kotlin/org/plentysoftware/connect/app/SignInActivity.kt:35:50 Unnecessary non-null assertion (!!) on a non-null receiver of type 'String'.
 
 > Task :app:compileFossReleaseJavaWithJavac
 > Task :app:mergeFossReleaseGeneratedProguardFiles
@@ -74,7 +74,7 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796389809921.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796431986024.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -84,7 +84,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 4m
+BUILD SUCCESSFUL in 2m 25s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-clock/plenty-clock/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_3LSssJ29.", "removed", null], ["Work phone", "dev_QnveIV84.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AVzXcSFT.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_AVzXcSFT.": 1, "dev_QnveIV84.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_3LSssJ29.", "removed", null], ["Work phone", "dev_QnveIV84.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AVzXcSFT.", "removed", "dev_msr6PP13zbAQ"], ["Google sdk_gphone64_x86_64", "dev_msr6PP13.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_QnveIV84.": 1, "dev_msr6PP13.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_3LSssJ29.", "removed", null], ["Work phone", "dev_QnveIV84.", "on", null], ["Google sdk_gphone64_x86_64", "dev_AVzXcSFT.", "removed", "dev_msr6PP13zbAQ"], ["Google sdk_gphone64_x86_64", "dev_msr6PP13.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_QnveIV84.": 1, "dev_msr6PP13.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_uD96NOtu.", "removed", null], ["Work phone", "dev_7tvqfyxd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_t41XIfRu.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7tvqfyxd.": 1, "dev_t41XIfRu.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_uD96NOtu.", "removed", null], ["Work phone", "dev_7tvqfyxd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_t41XIfRu.", "removed", "dev_QwzKrV6wkcLv"], ["Google sdk_gphone64_x86_64", "dev_QwzKrV6w.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7tvqfyxd.": 1, "dev_QwzKrV6w.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_uD96NOtu.", "removed", null], ["Work phone", "dev_7tvqfyxd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_t41XIfRu.", "removed", "dev_QwzKrV6wkcLv"], ["Google sdk_gphone64_x86_64", "dev_QwzKrV6w.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7tvqfyxd.": 1, "dev_QwzKrV6w.": 1}}}
 0 problems
 ```
