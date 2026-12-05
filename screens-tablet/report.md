@@ -2,7 +2,7 @@
 
 ## Problems
 
-None found.
+- Nothing happened after tapping **Settings > Advanced**
 Screen: tablet, 1600x2560
 
 
@@ -305,14 +305,11 @@ Settings > Privacy and security
 
 - Settings > Privacy and security: opened a new screen or dialog
 
-![Settings > Advanced](shots/067-settings-advanced.png)  
-Settings > Advanced
-
-- Settings > Advanced: opened a new screen or dialog
+- Settings > Advanced: **nothing happened**
 
 - Settings > Help: opened another app (com.android.chrome)
 
-![Settings > About](shots/068-settings-about.png)  
+![Settings > About](shots/067-settings-about.png)  
 Settings > About
 
 - Settings > About: opened a new screen or dialog
@@ -321,5 +318,5 @@ Settings > About
 ## The icon on the home screen
 
 
-![app drawer](shots/069-app-drawer.png)  
+![app drawer](shots/068-app-drawer.png)  
 app drawer
