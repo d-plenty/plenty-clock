@@ -1,9 +1,9 @@
 # household-release: success
 
-- commit: d9c88c93b10f54153ae7c4441c4adb96d3c70221
+- commit: 65fadbb399e96f5d2d6a8d9e0ac7aad89c5e7c25
 - ref: main
-- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47450309033
-- time: 2026-12-05T01:05:38Z
+- run: https://github.com/plentysoftware/plenty-clock/actions/runs/47495638064
+- time: 2026-12-05T08:02:57Z
 
 ## Errors
 ```
@@ -68,13 +68,13 @@ w: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/
 > Task :app:mergeFossReleaseJavaResource
 > Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:minifyFossReleaseWithR8
-> Task :app:compileFossReleaseArtProfile
 > Task :app:convertShrunkResourcesToBinaryFossRelease
+> Task :app:compileFossReleaseArtProfile
 > Task :app:optimizeFossReleaseResources
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796431986024.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796456945190.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-clock/plenty-clock/.household/plenty-connect/android/build/reports/problems/problems-report.html
 
@@ -84,7 +84,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 25s
+BUILD SUCCESSFUL in 3m 10s
 69 actionable tasks: 69 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 /home/runner/work/plenty-clock/plenty-clock/.household/plenty-apps/tools/screens.py:505: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
@@ -126,8 +126,8 @@ Screen: normal, 1080x2400
 
 ## Scenarios (checked on the server)
 
-- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_uD96NOtu.", "removed", null], ["Work phone", "dev_7tvqfyxd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_t41XIfRu.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7tvqfyxd.": 1, "dev_t41XIfRu.": 1}}}
-- uninstalled and installed again: {"devices": [["Old Pixel", "dev_uD96NOtu.", "removed", null], ["Work phone", "dev_7tvqfyxd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_t41XIfRu.", "removed", "dev_QwzKrV6wkcLv"], ["Google sdk_gphone64_x86_64", "dev_QwzKrV6w.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7tvqfyxd.": 1, "dev_QwzKrV6w.": 1}}}
-- left and joined again: {"devices": [["Old Pixel", "dev_uD96NOtu.", "removed", null], ["Work phone", "dev_7tvqfyxd.", "on", null], ["Google sdk_gphone64_x86_64", "dev_t41XIfRu.", "removed", "dev_QwzKrV6wkcLv"], ["Google sdk_gphone64_x86_64", "dev_QwzKrV6w.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_7tvqfyxd.": 1, "dev_QwzKrV6w.": 1}}}
+- first install, after the Plenty Connect app: {"devices": [["Old Pixel", "dev_duBNxXM-.", "removed", null], ["Work phone", "dev_ZjBnMYvD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_qKmsAuLU.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_ZjBnMYvD.": 1, "dev_qKmsAuLU.": 1}}}
+- uninstalled and installed again: {"devices": [["Old Pixel", "dev_duBNxXM-.", "removed", null], ["Work phone", "dev_ZjBnMYvD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_qKmsAuLU.", "removed", "dev_d80NHYGZYaAz"], ["Google sdk_gphone64_x86_64", "dev_d80NHYGZ.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_ZjBnMYvD.": 1, "dev_d80NHYGZ.": 1}}}
+- left and joined again: {"devices": [["Old Pixel", "dev_duBNxXM-.", "removed", null], ["Work phone", "dev_ZjBnMYvD.", "on", null], ["Google sdk_gphone64_x86_64", "dev_qKmsAuLU.", "removed", "dev_d80NHYGZYaAz"], ["Google sdk_gphone64_x86_64", "dev_d80NHYGZ.", "on", null]], "records": {"alarms": {"(other)": 4, "dev_ZjBnMYvD.": 1, "dev_d80NHYGZ.": 1}}}
 0 problems
 ```
